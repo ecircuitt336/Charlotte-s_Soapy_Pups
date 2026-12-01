@@ -6,6 +6,9 @@ import Team from "../components/sections/Team";
 import Gallery from "../components/sections/Gallery";
 import Testimonials from "../components/sections/Testimonials";
 import PricingPreview from "../components/sections/PricingPreview";
+import FAQ from "../components/sections/FAQ";
+import Location from "../components/sections/Location";
+import Contact from "../components/sections/Contact";
 
 export default function Home() {
   return (
@@ -18,6 +21,9 @@ export default function Home() {
       <Gallery />
       <Testimonials />
       <PricingPreview />
+      <FAQ />
+      <Location />
+      <Contact />
     </>
   );
 }
