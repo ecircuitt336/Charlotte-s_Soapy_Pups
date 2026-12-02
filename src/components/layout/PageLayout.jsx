@@ -6,7 +6,7 @@ export default function PageLayout() {
   return (
     <div className="flex min-h-screen flex-col">
       <Navbar />
-      <main id="main-content" className="flex-1">
+      <main>
         <Outlet />
       </main>
       <Footer />

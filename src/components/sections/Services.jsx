@@ -5,7 +5,8 @@ import { services } from "../../data/services";
 
 export default function Services() {
   return (
-    <Container className="flex flex-col gap-14">
+    <section id="services">
+      <Container className="flex flex-col gap-14">
         <SectionHeading
           id="services-heading"
           eyebrow="Our Grooming Services"
@@ -19,5 +20,6 @@ export default function Services() {
           ))}
         </div>
       </Container>
+    </section>
   );
 }

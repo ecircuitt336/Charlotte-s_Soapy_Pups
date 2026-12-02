@@ -5,14 +5,16 @@ import { faqData } from "../../data/faqData";
 
 export default function FAQ() {
   return (
-    <Container className="flex flex-col gap-14">
-      <SectionHeading
-        id="faq-heading"
-        eyebrow="Frequently Asked Questions"
-        title="Everything you need to know before you visit"
-      />
+    <section id="faq">
+      <Container className="flex flex-col gap-14">
+        <SectionHeading
+          id="faq-heading"
+          eyebrow="Frequently Asked Questions"
+          title="Everything you need to know before you visit"
+        />
 
-      <FAQAccordion items={faqData} />
-    </Container>
+        <FAQAccordion items={faqData} />
+      </Container>
+    </section>
   );
 }
