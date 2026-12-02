@@ -1,4 +1,3 @@
-// Reproduced verbatim from the salon's existing breed price list.
 export const pricingData = [
   { breed: "Australian Shepherd", price: "£60+" },
   { breed: "Beagle", price: "£35+" },
