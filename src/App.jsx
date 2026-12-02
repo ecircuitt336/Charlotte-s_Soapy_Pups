@@ -19,6 +19,14 @@ export default function App() {
             </Suspense>
           }
         />
+        <Route
+          path="*"
+          element={
+            <Suspense fallback={null}>
+              <Home />
+            </Suspense>
+          }
+        />
       </Routes>
     </BrowserRouter>
   );
