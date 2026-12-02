@@ -4,6 +4,7 @@ import { Suspense, lazy } from "react";
 
 // Lazy is used to only load the prices page when it is navigated to.
 const Prices = lazy(() => import("./pages/Prices"));
+const Policies = lazy(() => import("./pages/Policies"));
 
 export default function App() {
   return (
@@ -16,6 +17,15 @@ export default function App() {
             // Suspense prevents prices from rendering until it is loaded fully.
             <Suspense fallback={null}>
               <Prices />
+            </Suspense>
+          }
+        />
+        <Route
+          path="policies"
+          element={
+            // Suspense prevents prices from rendering until it is loaded fully.
+            <Suspense fallback={null}>
+              <Policies />
             </Suspense>
           }
         />
