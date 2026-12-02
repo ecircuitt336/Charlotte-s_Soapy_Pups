@@ -15,11 +15,8 @@ const NAV_LINKS = [
 ];
 
 export default function Navbar() {
-
   return (
-    <header
-      className="sticky top-0 z-50 transition-all duration-300 bg-rose-50/80 backdrop-blur-sm"
-    >
+    <header className="sticky top-0 z-50 transition-all duration-300 bg-rose-50/80 backdrop-blur-sm">
       <Container>
         <div className="flex h-20 items-center justify-between">
           <Link to="/" className="flex items-center gap-3">
@@ -28,20 +25,20 @@ export default function Navbar() {
               alt="Charlotte's Soapy Pups logo"
               width="48"
               height="48"
-              className="h-12 w-12 rounded-full object-cover shadow-soft"
+              className="h-12 w-12 rounded-full object-cover"
             />
-            <span className="font-display text-xl font-semibold text-rose-900 sm:text-2xl">
+            <span className="font-display text-xl font-semibold text-rose-900">
               {businessInfo.name}
             </span>
           </Link>
 
-          <nav aria-label="Primary" className="hidden items-center gap-7 lg:flex">
+          <nav className="items-center gap-7 flex">
             {NAV_LINKS.map((link) =>
               link.to ? (
                 <Link
                   key={link.label}
                   to={link.to}
-                  className="text-[0.95rem] font-medium text-ink-800 transition-colors hover:text-rose-700"
+                  className="text-[0.95rem] font-medium transition-colors hover:text-rose-700"
                 >
                   {link.label}
                 </Link>
@@ -49,15 +46,15 @@ export default function Navbar() {
                 <a
                   key={link.label}
                   href={link.href}
-                  className="text-[0.95rem] font-medium text-ink-800 transition-colors hover:text-rose-700"
+                  className="text-[0.95rem] font-medium transition-colors hover:text-rose-700"
                 >
                   {link.label}
                 </a>
-              )
+              ),
             )}
           </nav>
 
-          <div className="hidden items-center gap-3 lg:flex">
+          <div className="items-center gap-3 flex">
             <Button
               as="a"
               href={`tel:${businessInfo.groomingPhone}`}
